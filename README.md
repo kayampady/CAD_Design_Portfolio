@@ -20,3 +20,5 @@ Ensures minimal stagnation and smooth collection flow
 -Pantograph Assembly
 Designed rotational linkage system for motion transfer
 Verified kinematic feasibility using assembly constraints
+
+**Detailed CAD source files are not shared due to incubation project confidentiality.**
